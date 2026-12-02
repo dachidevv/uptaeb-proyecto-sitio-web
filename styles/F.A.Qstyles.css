@@ -1,5 +1,5 @@
 /*F.A.Q*/
-/*apartado  configuracion de prguntas y respuesta*/
+  /*apartado configuración de preguntas y respuestas*/
 
 .titulo-preguntas {
   width: 80%;
@@ -9,27 +9,15 @@
   justify-content: center;
 }
 
-  /*configuracion de contedor de informacion de preguntas frecuentas*/
+  /*configuración de contenedor de información de preguntas frecuentes*/
 
 .contenedor-preguntas {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-
-
   width: 80%;
   margin: 0 auto;
 }
-  /*configuracion de el listado de preguntas frecuentas*/
+  /*configuración del listado de preguntas frecuentes*/
 
 .listado-preguntas {
-
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  
   width: 80%;
   margin: 0 auto;
 }
@@ -47,7 +35,7 @@
   border-radius: 100px;
 }
 
-  /*configuracion class de acordeon*/
+  /*configuración class de acordeon*/
 
 .acordeon {
 
@@ -58,20 +46,17 @@
 }
 
 .acordeon-header {
-  
   list-style: none; 
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 20px;
-  cursor: pointer;
-  color: #080808;
+  padding: 1rem;
   font-size: 1.1rem;
   font-weight: bold;
+
+  cursor: pointer;
+  color: #080808;
 }
 
 .acordeon-contenedor {
-  padding: 0 20px 20px 20px;
+ padding: 0 1rem 1rem 1rem;
   color: #030303;
   line-height: 1.6;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
