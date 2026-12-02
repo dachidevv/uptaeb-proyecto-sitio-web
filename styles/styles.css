@@ -24,6 +24,10 @@ body {
 }
     /* NAV */
 
+.menu-movil{
+  display: none;
+}
+
 .nav-bar {
   /*posicionamiento de los elementos*/
   display: flex;
@@ -39,12 +43,7 @@ body {
   height: 120px;
 }
 
-.menu-movil{
-  display: none;
-}
-
 .nav-bar a {
-  /* display: inline-flex; */
   height: auto;
 
   padding: 1rem;
@@ -214,10 +213,8 @@ body {
       }
       
       .contenedor-info h1 {
-      
-  
-      text-align: center;
       align-self: center;
+      text-align: center;
       padding: 2rem;
       
       font-size: 4rem;
@@ -227,7 +224,6 @@ body {
       }
 
       .contenedor-info p {
-      align-self: center;
       text-align: center;
       
       /* tamaño de la clase */
@@ -237,7 +233,6 @@ body {
       font-size: 1.6rem;
       line-height: 2.3rem;
       letter-spacing: 0.04rem;
-      /* esta fuente se va a seguir usando en los p*/
       
     } 
 

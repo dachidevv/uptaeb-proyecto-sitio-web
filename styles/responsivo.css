@@ -57,8 +57,8 @@
 }
 
 .menu-movil-contenido a {
-  display:block;
-  padding:0.75em;
+  display: block;
+  padding: 0.75em;
   visibility: visible;
 
   }
@@ -104,7 +104,6 @@
   }
 
   .contenedor-info p {
-    min-width: unset; /* Desactiva el ancho mínimo fijo */
     width: 100%;
     font-size: 1.1rem;
     line-height: 1.6rem;
@@ -112,7 +111,7 @@
 
 
   .contenedor-aboutme {
-  display: flex;
-  width: 80%;
+    display: flex;
+    width: 80%;
   }
 }
