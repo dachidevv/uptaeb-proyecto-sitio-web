@@ -218,6 +218,17 @@ footer {
         overflow: hidden;
       }
       
+      .contenedor-info a {
+        align-self: center;
+        text-decoration: none;
+        margin-top: 1rem;
+        padding: 0.5rem;
+
+        border-radius: 20px;
+        color: black;
+        border: 1px solid black;
+      }
+
       .contenedor-info h1 {
       align-self: center;
       text-align: center;
