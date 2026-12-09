@@ -12,7 +12,6 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     padding: 1rem;
-    
 }
 
 .grid div {
@@ -21,4 +20,20 @@
     justify-content: center;
     padding: 2rem;
     border: 1px solid black;
+}
+
+.grid-producto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.grid-producto p {
+    border: 1px solid black;
+    border-radius: px;
+    width: 50%;
+    
+    padding: 1rem;
+    align-self: center;
+    
 }

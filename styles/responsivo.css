@@ -1,10 +1,9 @@
-
-                                /* |°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°| 
+ /* |°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°| 
                                   
-                                                    5. MEDIA QUERIES
+                 5. MEDIA QUERIES
                                   
-                                  |°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°|
-                                */
+    |°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°|
+ */
 
 
   /* NAVBAR */
@@ -69,18 +68,18 @@
   
   
 
-  /* --- HERO ADAPTATIVO --- */
+  /* HERO ADAPTATIVO */
   .hero {
-    width: 95%; /* Mayor aprovechamiento del espacio lateral */
-    border-radius: 30px; /* Bordes más suaves en móvil */
+    width: 95%; /* mayor aprovechamiento del espacio lateral */
+    border-radius: 30px; /* bordes más suaves en móvil */
     padding: 2rem 1rem;
   }
 
   .hero p {
-    font-size: 1.8rem; /* Reducción de tamaño para evitar desbordes */
+    font-size: 1.8rem; /* reducción de tamaño para evitar desbordes */
   }
 
-  /* --- BANNERS DE PRODUCTOS EN COLUMNA --- */
+  /* BANNERS DE PRODUCTOS EN COLUMNA  */
   .banner-base {
     flex-direction: column; /* Apila imagen y texto verticalmente */
     width: 90%;
@@ -113,5 +112,9 @@
   .contenedor-aboutme {
     display: flex;
     width: 80%;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
   }
 }
