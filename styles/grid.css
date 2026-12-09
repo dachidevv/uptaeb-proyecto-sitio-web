@@ -22,3 +22,19 @@
     padding: 2rem;
     border: 1px solid black;
 }
+
+.grid-producto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.grid-producto p {
+    border: 1px solid black;
+    border-radius: 40px;
+    width: 20%;
+    
+    padding: 1rem;
+    align-self: center;
+    
+}
